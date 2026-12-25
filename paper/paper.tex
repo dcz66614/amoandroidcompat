@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,hyperref}
+\title{AmoAndroidCompat: Android-Unsupported Declarations in AMO Add-ons Listed for Firefox for Android}
+\author{P103 AmoAndroidCompat}
+\date{2026-12-25}
+\begin{document}
+\maketitle
+\begin{abstract}
+Firefox for Android add-ons are distributed through AMO, where compatibility
+warnings from the submission linter do not block listing. We froze, before any
+pilot, a headline definition (option B): an eligible add-on declares at least
+one Android-unsupported required main-UI manifest key or required permission
+(excluding \texttt{commands} and optional permissions), judged against MDN
+browser-compat-data 8.1.14. In a stratified sample of the AMO Android
+top-10,000 frame (172/600 eligible), the frame-weighted headline is
+\textbf{24.0\%} (95\% CI 20.0--27.9\%, stratified FPC; author-cluster
+bootstrap 19.7--28.3\%). The headline is dominated by the \texttt{menus}
+permission (138/600); excluding menus-only cases it falls to 9.6\%, and only
+8/600 add-ons (1.5\% weighted) declare an unsupported UI key with no supported
+surface at all. This is a declaration-layer contradiction measurement: we do
+not execute add-on code and do not claim crashes or unusability.
+\end{abstract}
+
+\section{Introduction}
+AMO lists 28,808 extensions for Android (API v5 search, read 2026-12-25).
+Developers may declare Android support explicitly via
+\texttt{browser\_specific\_settings.gecko\_android} or be listed through AMO
+compatibility metadata. Mozilla's addons-linter already warns about
+Android-unsupported manifest fields and permissions, but warnings do not block
+signing or listing \cite{linter}. The open empirical question is the size and
+composition of the resulting live stock. Prior AMO API measurement covers
+data-collection permission adoption \cite{extenify}, not Android support
+contradictions. Our contribution is a pre-registered stratified measurement
+with explicit/implicit tracks, a zero-supported-surface subset, and a
+single-command pre-check CLI; we claim no algorithmic novelty over the linter.
+
+\section{Method}
+Truth table: MDN browser-compat-data \texttt{@mdn/browser-compat-data@8.1.14}
+\cite{bcd}, sha256 \texttt{d5cfd1af\ldots f57f4}, fetched 2026-12-25.
+Unsupported main-UI keys (\texttt{firefox\_android.version\_added=false}):
+\texttt{sidebar\_action}, \texttt{devtools\_page}, \texttt{omnibox},
+\texttt{chrome\_url\_overrides}, \texttt{chrome\_settings\_overrides},
+\texttt{side\_panel}. Unsupported required permissions: \texttt{bookmarks},
+\texttt{contextualIdentities}, \texttt{history}, \texttt{identity},
+\texttt{menus} (including Chrome name \texttt{contextMenus}), \texttt{search},
+\texttt{sessions}, \texttt{tabGroups}, \texttt{windows}. Diagnostic only:
+\texttt{commands}, optional permissions, theme keys, and
+\texttt{downloads}/\texttt{topSites} (BCD \texttt{version\_removed} on Android).
+
+Frame: AMO API v5 \texttt{app=android\&type=extension\&sort=users} top 10,000
+by average daily users. Pilot (seed 10301, stratified $n=240$) passed its
+frozen gate without relaxation: 240 eligible, 0 fetch/parse errors, headline
+87/240, explicit subset 32/87 = 36.8\%. Main sample (seed 10302, $n=600$):
+ranks 1--100 census, 101--1000 $n=150$, 1001--5000 $n=150$, 5001--10000
+$n=200$. Manifests were extracted from current .xpi files by HTTP Range
+(central directory plus manifest entry) for all 600 records: 34.1 MB
+transferred versus 732.2 MB of packages (4.7\%). One production classifier
+(\texttt{core.py}) is shared by CLI, analysis, and tests; analysis recomputes
+classifications from stored manifests. We report stratified FPC CIs,
+author-cluster bootstrap, domain-estimation leave-largest-author-out,
+daily-user weighting, Manski bounds, and orthogonal sensitivities. Audit:
+80 cases across all leaf classes, full manifest read, single annotator
+LLM-assisted.
+
+\section{Results}
+Headline 172/600 = 28.7\% unweighted, \textbf{24.0\%} frame-weighted
+(20.0--27.9\%). Fetch/parse errors were 0/600, so Manski bounds collapse to
+the headline; that reflects this sample, not a general robustness claim.
+Tiers decline with rank: 46/100, 46/150, 44/150, 36/200 (Figure~\ref{fig:main}).
+Explicit \texttt{gecko\_android} add-ons are more often headline-positive
+(71/217 = 32.7\%) than implicit ones (101/383 = 26.4\%, unweighted), and MV2
+(116/363 = 32.0\%) more than MV3 (56/237 = 23.6\%). Current files from
+2025+ (101/359 = 28.1\%) resemble pre-2025 files (71/241 = 29.5\%), so the
+stock is not purely stale.
+
+Decomposition matters more than the headline. Of 172 positives, 131 are
+permission-only, 17 UI-key-only, and 24 both. \texttt{menus} alone appears in
+138/600; excluding menus-only cases, the weighted rate is 9.6\%
+(6.8--12.3\%). UI keys: \texttt{sidebar\_action} 25, \texttt{omnibox} 6,
+\texttt{chrome\_url\_overrides} 6, \texttt{chrome\_settings\_overrides} 6,
+\texttt{devtools\_page} 4. Other permissions are small (identity 11,
+contextualIdentities 11, history 10). The zero-supported-surface subset ---
+unsupported UI key and no action/content-script/DNR/options/background-intercept
+surface --- is 8/600, 1.5\% weighted (0.4--2.6\%). Daily-user-weighted
+exposure is 71.7\% (design-weighted), because the most-used add-ons commonly
+require \texttt{menus}; this is declaration exposure, not user breakage.
+Leave-largest-author-out (baris-derin, 6 positives) gives 23.2\%.
+Sensitivities (weighted): +commands 29.2\%, +optional 24.3\%,
++removed permissions 28.6\%, UI-key rate 6.4\%, permission rate 20.7\%.
+Audit agreed 80/80.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig1.pdf}
+\caption{Left: headline rate by rank stratum with $k/n$. Right: frame-weighted
+decomposition. The menus permission dominates the headline.}
+\label{fig:main}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Stratum & Frame $N$ & Sample $n$ & Headline $k/n$ \\
+\midrule
+1--100 & 100 & 100 & 46/100 \\
+101--1000 & 900 & 150 & 46/150 \\
+1001--5000 & 4000 & 150 & 44/150 \\
+5001--10000 & 5000 & 200 & 36/200 \\
+\bottomrule
+\end{tabular}
+\caption{Stratified design and unweighted tier rates.}
+\end{table}
+
+\section{Discussion and limitations}
+The honest reading is narrow: roughly a quarter of the top-10,000 Android-listed
+catalogue declares something MDN says Firefox for Android does not support,
+but most of that is one auxiliary permission, \texttt{menus}, in add-ons that
+retain supported surfaces and at most degrade partially. The strong
+contradiction --- no supported surface at all --- is about 1.5\%. Explicit
+Android declarations do not protect against the contradiction; if anything
+they correlate with larger, older, feature-rich add-ons. Limitations:
+declaration layer only, no runtime or JS analysis; BCD may lag or simplify
+partial support; frame is top-10,000 by daily users on one day, not all
+28,808; single annotator LLM-assisted audit; targeted novelty search;
+\texttt{contextMenus} is treated as Firefox \texttt{menus}; host patterns and
+unknown permissions are ignored. The CLI (\texttt{amo-android-compat}, exit
+1/0/2) lets developers pre-check a slug, .xpi, or manifest before listing.
+
+\begin{thebibliography}{9}
+\bibitem{linter} Mozilla, addons-linter rules.
+\url{https://mozilla.github.io/addons-linter/} (read 2026-12-25).
+\bibitem{extenify} Extenify, Firefox data collection permissions, 2026-12-08.
+\url{https://extenify.app/blog/firefox-data-collection-permissions} (read 2026-12-25).
+\bibitem{bcd} MDN, browser-compat-data 8.1.14.
+\url{https://github.com/mdn/browser-compat-data} (read 2026-12-25).
+\bibitem{amo} Mozilla, AMO API v5 add-on search.
+\url{https://addons.mozilla.org/api/v5/addons/search/} (read 2026-12-25).
+\bibitem{ew} Mozilla Extension Workshop, Developing extensions for Firefox for Android.
+\url{https://extensionworkshop.com/documentation/develop/developing-extensions-for-firefox-for-android/}
+(read 2026-12-25).
+\end{thebibliography}
+\end{document}

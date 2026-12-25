@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "amo-android-compat"
+version = "0.1.0"
+description = "Audit AMO Android-listed add-ons for Android-unsupported manifest declarations"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+amo-android-compat = "amo_android_compat.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

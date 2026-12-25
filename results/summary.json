@@ -1,0 +1,252 @@
+{
+  "project": "P103 AmoAndroidCompat",
+  "date": "2026-12-25",
+  "bcd": {
+    "version": "8.1.14",
+    "sha256": "d5cfd1af411cd650fa3900c00e44db696b5e429c888f1cde09beb444cb2f57f4"
+  },
+  "frame": {
+    "total_android_extensions": 28808,
+    "frame_top_n": 10000,
+    "strata_frame_n": [
+      100,
+      900,
+      4000,
+      5000
+    ]
+  },
+  "pilot": {
+    "n": 240,
+    "eligible": 240,
+    "fetch_error": 0,
+    "parse_error": 0,
+    "headline_k": 87,
+    "headline_rate": 0.3625,
+    "explicit_n": 87,
+    "explicit_headline_k": 32,
+    "explicit_rate": 0.367816091954023,
+    "authors_headline": 90,
+    "gate_pass": true
+  },
+  "main": {
+    "n": 600,
+    "eligible": 600,
+    "fetch_error": 0,
+    "parse_error": 0,
+    "not_android_compat": 0,
+    "headline_k": 172,
+    "headline_unweighted": 0.2866666666666667,
+    "headline_weighted": {
+      "rate": 0.23953333333333335,
+      "se": 0.020047123406815616,
+      "ci95": [
+        0.20024097145597475,
+        0.27882569521069195
+      ],
+      "weighted_num": 2395.3333333333335,
+      "weighted_den": 10000.0
+    },
+    "cluster_bootstrap": {
+      "clusters": 567,
+      "ci95": [
+        0.19672406269929177,
+        0.28331396314129176
+      ]
+    },
+    "loo_largest_author": {
+      "author": "baris-derin",
+      "headline_in_sample": 6,
+      "weighted": {
+        "rate": 0.23203043463623205,
+        "se": 0.0199703420341253,
+        "ci95": [
+          0.19288856424934647,
+          0.2711723050231176
+        ],
+        "weighted_num": 2297.3333333333335,
+        "weighted_den": 9901.0
+      }
+    },
+    "tiers": [
+      {
+        "stratum": "1-100",
+        "frame_n": 100,
+        "sample_n": 100,
+        "k": 46,
+        "n": 100,
+        "rate": 0.46
+      },
+      {
+        "stratum": "101-1000",
+        "frame_n": 900,
+        "sample_n": 150,
+        "k": 46,
+        "n": 150,
+        "rate": 0.30666666666666664
+      },
+      {
+        "stratum": "1001-5000",
+        "frame_n": 4000,
+        "sample_n": 150,
+        "k": 44,
+        "n": 150,
+        "rate": 0.29333333333333333
+      },
+      {
+        "stratum": "5001-10000",
+        "frame_n": 5000,
+        "sample_n": 200,
+        "k": 36,
+        "n": 200,
+        "rate": 0.18
+      }
+    ],
+    "explicit_track": {
+      "k": 71,
+      "n": 217,
+      "rate": 0.3271889400921659
+    },
+    "implicit_track": {
+      "k": 101,
+      "n": 383,
+      "rate": 0.26370757180156656
+    },
+    "mv2": {
+      "k": 116,
+      "n": 363,
+      "rate": 0.31955922865013775
+    },
+    "mv3": {
+      "k": 56,
+      "n": 237,
+      "rate": 0.23628691983122363
+    },
+    "ui_only": 17,
+    "perm_only": 131,
+    "both": 24,
+    "zero_surface_k": 8,
+    "ui_hit_counts": {
+      "devtools_page": 4,
+      "sidebar_action": 25,
+      "omnibox": 6,
+      "chrome_url_overrides": 6,
+      "chrome_settings_overrides": 6
+    },
+    "perm_hit_counts": {
+      "menus": 138,
+      "history": 10,
+      "identity": 11,
+      "contextualIdentities": 11,
+      "search": 1,
+      "sessions": 1,
+      "bookmarks": 3,
+      "tabGroups": 1
+    },
+    "daily_user_weighted_design": 0.7169863690878172,
+    "daily_user_weighted_unweighted": 0.7647453097280255,
+    "authors_headline": 171,
+    "fetch_methods": {
+      "range": 600
+    },
+    "bytes_transferred": 34065365,
+    "file_bytes": 732211844,
+    "manski_weighted": [
+      0.23953333333333335,
+      0.23953333333333335
+    ],
+    "file_2025plus": {
+      "k": 101,
+      "n": 359,
+      "rate": 0.28133704735376047
+    },
+    "file_pre2025": {
+      "k": 71,
+      "n": 241,
+      "rate": 0.2946058091286307
+    }
+  },
+  "sensitivities": {
+    "plus_commands": {
+      "rate": 0.2918666666666667,
+      "se": 0.021405542765845283,
+      "ci95": [
+        0.24991180284560996,
+        0.33382153048772345
+      ],
+      "weighted_num": 2918.666666666667,
+      "weighted_den": 10000.0
+    },
+    "plus_optional": {
+      "rate": 0.2428,
+      "se": 0.020119741797120557,
+      "ci95": [
+        0.2033653060776437,
+        0.2822346939223563
+      ],
+      "weighted_num": 2428.0,
+      "weighted_den": 10000.0
+    },
+    "plus_removed_perms": {
+      "rate": 0.2857666666666667,
+      "se": 0.021254049526605565,
+      "ci95": [
+        0.24410872959451982,
+        0.32742460373881366
+      ],
+      "weighted_num": 2857.666666666667,
+      "weighted_den": 10000.0
+    },
+    "ui_only_rate": {
+      "rate": 0.06373333333333334,
+      "se": 0.011650671755637616,
+      "ci95": [
+        0.04089801669228361,
+        0.08656864997438307
+      ],
+      "weighted_num": 637.3333333333334,
+      "weighted_den": 10000.0
+    },
+    "perm_only_rate": {
+      "rate": 0.2067,
+      "se": 0.018911312016036495,
+      "ci95": [
+        0.16963382844856847,
+        0.24376617155143152
+      ],
+      "weighted_num": 2067.0,
+      "weighted_den": 10000.0
+    },
+    "zero_surface_rate": {
+      "rate": 0.014966666666666668,
+      "se": 0.005806416004370433,
+      "ci95": [
+        0.00358609129810062,
+        0.026347242035232716
+      ],
+      "weighted_num": 149.66666666666669,
+      "weighted_den": 10000.0
+    },
+    "excluding_menus_only": {
+      "rate": 0.09563333333333333,
+      "se": 0.014016360989812765,
+      "ci95": [
+        0.06816126579330031,
+        0.12310540087336636
+      ],
+      "weighted_num": 956.3333333333334,
+      "weighted_den": 10000.0
+    }
+  },
+  "audit": {
+    "n": 80,
+    "agree": 80,
+    "classes": {
+      "zero_surface": 8,
+      "ui_only": 10,
+      "both": 10,
+      "perm_only": 12,
+      "clean_explicit": 20,
+      "clean_implicit": 20
+    }
+  }
+}

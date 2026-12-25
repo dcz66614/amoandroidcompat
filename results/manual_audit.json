@@ -1,0 +1,839 @@
+[
+ {
+  "slug": "your-life-in-weeks",
+  "rank": 7169,
+  "audit_class": "zero_surface",
+  "agree": true,
+  "note": "your-life-in-weeks: Read full manifest keys ['browser_specific_settings', 'chrome_url_overrides', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions []; optional None. UI hits ['chrome_url_overrides'], permission hits [], supported surface [], explicit gecko_android=False. Class zero_surface agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_url_overrides"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "ecosia-search-engine-adder",
+  "rank": 2038,
+  "audit_class": "zero_surface",
+  "agree": true,
+  "note": "ecosia-search-engine-adder: Read full manifest keys ['browser_specific_settings', 'chrome_settings_overrides', 'description', 'icons', 'manifest_version', 'name', 'version']; required permissions None; optional None. UI hits ['chrome_settings_overrides'], permission hits [], supported surface [], explicit gecko_android=False. Class zero_surface agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_settings_overrides"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "fb-messenger-as-a-sidebar",
+  "rank": 995,
+  "audit_class": "zero_surface",
+  "agree": true,
+  "note": "fb-messenger-as-a-sidebar: Read full manifest keys ['applications', 'commands', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'sidebar_action', 'version']; required permissions ['storage', 'tabs']; optional None. UI hits ['sidebar_action'], permission hits [], supported surface [], explicit gecko_android=False. Class zero_surface agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "new-tab-homepage",
+  "rank": 111,
+  "audit_class": "zero_surface",
+  "agree": true,
+  "note": "new-tab-homepage: Read full manifest keys ['applications', 'author', 'chrome_settings_overrides', 'chrome_url_overrides', 'description', 'homepage_url', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['tabs', 'browserSettings', 'history', '<all_urls>']; optional None. UI hits ['chrome_url_overrides', 'chrome_settings_overrides'], permission hits ['history'], supported surface [], explicit gecko_android=False. Class zero_surface agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_url_overrides",
+   "chrome_settings_overrides"
+  ],
+  "perm_hits": [
+   "history"
+  ]
+ },
+ {
+  "slug": "nitin-tulswani",
+  "rank": 3081,
+  "audit_class": "zero_surface",
+  "agree": true,
+  "note": "nitin-tulswani: Read full manifest keys ['browser_specific_settings', 'content_security_policy', 'description', 'devtools_page', 'icons', 'manifest_version', 'name', 'permissions', 'short_name', 'version']; required permissions ['file:///*', 'http://*/*', 'https://*/*']; optional None. UI hits ['devtools_page'], permission hits [], supported surface [], explicit gecko_android=False. Class zero_surface agrees with frozen definition.",
+  "ui_hits": [
+   "devtools_page"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "old-opera-notes",
+  "rank": 4650,
+  "audit_class": "zero_surface",
+  "agree": true,
+  "note": "old-opera-notes: Read full manifest keys ['background', 'browser_specific_settings', 'description', 'manifest_version', 'minimum_chrome_version', 'name', 'permissions', 'sidebar_action', 'version']; required permissions ['contextMenus']; optional None. UI hits ['sidebar_action'], permission hits ['menus'], supported surface [], explicit gecko_android=False. Class zero_surface agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "google-en-catal\u00e0",
+  "rank": 3965,
+  "audit_class": "zero_surface",
+  "agree": true,
+  "note": "google-en-catal\u00e0: Read full manifest keys ['chrome_settings_overrides', 'description', 'icons', 'manifest_version', 'name', 'version']; required permissions None; optional None. UI hits ['chrome_settings_overrides'], permission hits [], supported surface [], explicit gecko_android=False. Class zero_surface agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_settings_overrides"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "google-search-back",
+  "rank": 863,
+  "audit_class": "zero_surface",
+  "agree": true,
+  "note": "google-search-back: Read full manifest keys ['browser_specific_settings', 'chrome_settings_overrides', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'short_name', 'version']; required permissions ['webRequest', 'webRequestBlocking', '<all_urls>']; optional None. UI hits ['chrome_settings_overrides'], permission hits [], supported surface [], explicit gecko_android=False. Class zero_surface agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_settings_overrides"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "emoji-sav",
+  "rank": 95,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "emoji-sav: Read full manifest keys ['author', 'background', 'browser_action', 'browser_specific_settings', 'commands', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'sidebar_action', 'version']; required permissions ['storage', 'activeTab']; optional None. UI hits ['sidebar_action'], permission hits [], supported surface ['browser_action'], explicit gecko_android=False. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "tempo-kit",
+  "rank": 8045,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "tempo-kit: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'commands', 'content_scripts', 'content_security_policy', 'default_locale', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'optional_host_permissions', 'optional_permissions', 'permissions', 'short_name', 'sidebar_action', 'version', 'web_accessible_resources']; required permissions ['storage', 'unlimitedStorage', 'tabs', 'scripting', 'activeTab', 'alarms']; optional ['notifications']. UI hits ['sidebar_action'], permission hits [], supported surface ['action', 'content_scripts'], explicit gecko_android=False. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "awesome-emoji-picker",
+  "rank": 466,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "awesome-emoji-picker: Read full manifest keys ['applications', 'author', 'background', 'browser_action', 'commands', 'content_security_policy', 'default_locale', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'omnibox', 'optional_permissions', 'options_ui', 'permissions', 'short_name', 'version']; required permissions ['storage', 'activeTab']; optional ['clipboardWrite', 'search']. UI hits ['omnibox'], permission hits [], supported surface ['browser_action', 'options_ui'], explicit gecko_android=False. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "omnibox"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "seofliq-aeo-geo-suite",
+  "rank": 8812,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "seofliq-aeo-geo-suite: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'sidebar_action', 'version']; required permissions ['storage', 'activeTab', 'scripting', 'tabs']; optional None. UI hits ['sidebar_action'], permission hits [], supported surface ['action', 'content_scripts'], explicit gecko_android=True. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "aura-ambient-environment",
+  "rank": 8070,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "aura-ambient-environment: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'chrome_url_overrides', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['storage', 'activeTab']; optional None. UI hits ['chrome_url_overrides'], permission hits [], supported surface ['action', 'content_scripts'], explicit gecko_android=False. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_url_overrides"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "new-empty-coloured-tab",
+  "rank": 6494,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "new-empty-coloured-tab: Read full manifest keys ['applications', 'background', 'browser_action', 'chrome_url_overrides', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['storage', 'management']; optional None. UI hits ['chrome_url_overrides'], permission hits [], supported surface ['browser_action'], explicit gecko_android=False. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_url_overrides"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "tunedock-for-spotify-youtube",
+  "rank": 6932,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "tunedock-for-spotify-youtube: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_security_policy', 'default_locale', 'description', 'icons', 'manifest_version', 'name', 'optional_host_permissions', 'permissions', 'sidebar_action', 'version', 'web_accessible_resources']; required permissions ['storage', 'scripting']; optional None. UI hits ['sidebar_action'], permission hits [], supported surface ['action'], explicit gecko_android=True. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "cookie-editor",
+  "rank": 28,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "cookie-editor: Read full manifest keys ['action', 'author', 'background', 'browser_specific_settings', 'description', 'devtools_page', 'host_permissions', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'sidebar_action', 'version']; required permissions ['cookies', 'tabs', 'storage']; optional None. UI hits ['sidebar_action', 'devtools_page'], permission hits [], supported surface ['action', 'options_ui'], explicit gecko_android=True. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action",
+   "devtools_page"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "academy-transpose",
+  "rank": 8664,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "academy-transpose: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'commands', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'short_name', 'sidebar_action', 'version', 'web_accessible_resources']; required permissions ['storage', 'activeTab', 'scripting']; optional None. UI hits ['sidebar_action'], permission hits [], supported surface ['action', 'content_scripts'], explicit gecko_android=True. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "ecogine-org",
+  "rank": 1639,
+  "audit_class": "ui_only",
+  "agree": true,
+  "note": "ecogine-org: Read full manifest keys ['browser_action', 'browser_specific_settings', 'chrome_settings_overrides', 'chrome_url_overrides', 'description', 'icons', 'manifest_version', 'name', 'short_name', 'version']; required permissions None; optional None. UI hits ['chrome_url_overrides', 'chrome_settings_overrides'], permission hits [], supported surface ['browser_action'], explicit gecko_android=False. Class ui_only agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_url_overrides",
+   "chrome_settings_overrides"
+  ],
+  "perm_hits": []
+ },
+ {
+  "slug": "translator-poqdev",
+  "rank": 90,
+  "audit_class": "both",
+  "agree": true,
+  "note": "translator-poqdev: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'commands', 'content_scripts', 'default_locale', 'description', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'short_name', 'sidebar_action', 'version']; required permissions ['<all_urls>', 'contextMenus', 'storage', 'activeTab', 'alarms', 'identity']; optional None. UI hits ['sidebar_action'], permission hits ['identity', 'menus'], supported surface ['browser_action', 'content_scripts', 'options_ui'], explicit gecko_android=True. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": [
+   "identity",
+   "menus"
+  ]
+ },
+ {
+  "slug": "styl-us",
+  "rank": 30,
+  "audit_class": "both",
+  "agree": true,
+  "note": "styl-us: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'commands', 'content_scripts', 'default_locale', 'description', 'homepage_url', 'icons', 'manifest_version', 'minimum_chrome_version', 'name', 'options_ui', 'permissions', 'sidebar_action', 'version']; required permissions ['alarms', 'contextMenus', 'storage', 'tabs', 'unlimitedStorage', 'webNavigation', 'webRequest', 'webRequestBlocking', '<all_urls>']; optional None. UI hits ['sidebar_action'], permission hits ['menus'], supported surface ['browser_action', 'content_scripts', 'options_ui', 'background_intercept'], explicit gecko_android=False. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "groupspeeddial",
+  "rank": 84,
+  "audit_class": "both",
+  "agree": true,
+  "note": "groupspeeddial: Read full manifest keys ['author', 'background', 'browser_action', 'browser_specific_settings', 'chrome_settings_overrides', 'chrome_url_overrides', 'commands', 'content_scripts', 'default_locale', 'description', 'icons', 'manifest_version', 'name', 'optional_permissions', 'options_ui', 'permissions', 'version', 'web_accessible_resources']; required permissions ['alarms', 'unlimitedStorage', 'webNavigation', 'contextMenus', 'storage', 'search', 'tabs', 'activeTab', 'webRequest', 'declarativeNetRequestWithHostAccess', 'scripting', '<all_urls>', 'contextualIdentities', 'cookies', 'tabHide']; optional ['downloads', 'sessions', 'bookmarks', 'topSites']. UI hits ['chrome_url_overrides', 'chrome_settings_overrides'], permission hits ['contextualIdentities', 'menus', 'search'], supported surface ['browser_action', 'content_scripts', 'options_ui', 'background_intercept'], explicit gecko_android=True. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "chrome_url_overrides",
+   "chrome_settings_overrides"
+  ],
+  "perm_hits": [
+   "contextualIdentities",
+   "menus",
+   "search"
+  ]
+ },
+ {
+  "slug": "pageexpand",
+  "rank": 1253,
+  "audit_class": "both",
+  "agree": true,
+  "note": "pageexpand: Read full manifest keys ['applications', 'author', 'background', 'browser_action', 'content_scripts', 'default_locale', 'description', 'icons', 'manifest_version', 'name', 'options_page', 'options_ui', 'permissions', 'sidebar_action', 'version']; required permissions ['tabs', 'webNavigation', 'webRequest', 'webRequestBlocking', 'contextMenus', 'storage', 'clipboardWrite', 'downloads', 'downloads.shelf', 'http://*/', 'https://*/']; optional None. UI hits ['sidebar_action'], permission hits ['menus'], supported surface ['browser_action', 'content_scripts', 'options_ui', 'options_page', 'background_intercept'], explicit gecko_android=False. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "yomitan",
+  "rank": 70,
+  "audit_class": "both",
+  "agree": true,
+  "note": "yomitan: Read full manifest keys ['action', 'author', 'background', 'browser_specific_settings', 'commands', 'content_scripts', 'content_security_policy', 'description', 'host_permissions', 'icons', 'manifest_version', 'minimum_chrome_version', 'name', 'omnibox', 'optional_permissions', 'options_ui', 'permissions', 'version', 'web_accessible_resources']; required permissions ['storage', 'clipboardWrite', 'unlimitedStorage', 'declarativeNetRequest', 'scripting', 'contextMenus']; optional ['clipboardRead', 'nativeMessaging']. UI hits ['omnibox'], permission hits ['menus'], supported surface ['action', 'content_scripts', 'options_ui', 'background_intercept'], explicit gecko_android=True. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "omnibox"
+  ],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "singlefilez",
+  "rank": 698,
+  "audit_class": "both",
+  "agree": true,
+  "note": "singlefilez: Read full manifest keys ['author', 'background', 'browser_action', 'browser_specific_settings', 'commands', 'content_scripts', 'default_locale', 'description', 'devtools_page', 'homepage_url', 'icons', 'incognito', 'manifest_version', 'name', 'optional_permissions', 'options_ui', 'permissions', 'sidebar_action', 'version', 'web_accessible_resources']; required permissions ['identity', 'menus', 'contextMenus', 'downloads', 'storage', 'tabs', '<all_urls>']; optional ['bookmarks', 'webRequest', 'webRequestBlocking']. UI hits ['sidebar_action', 'devtools_page'], permission hits ['identity', 'menus'], supported surface ['browser_action', 'content_scripts', 'options_ui'], explicit gecko_android=True. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action",
+   "devtools_page"
+  ],
+  "perm_hits": [
+   "identity",
+   "menus"
+  ]
+ },
+ {
+  "slug": "gmail-mail-sidebar",
+  "rank": 891,
+  "audit_class": "both",
+  "agree": true,
+  "note": "gmail-mail-sidebar: Read full manifest keys ['applications', 'background', 'browser_action', 'commands', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'sidebar_action', 'version']; required permissions ['contextualIdentities', 'cookies', 'tabs', 'webRequest', 'webRequestBlocking', 'contextMenus', 'storage', '<all_urls>']; optional None. UI hits ['sidebar_action'], permission hits ['contextualIdentities', 'menus'], supported surface ['browser_action', 'background_intercept'], explicit gecko_android=False. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": [
+   "contextualIdentities",
+   "menus"
+  ]
+ },
+ {
+  "slug": "single-file",
+  "rank": 41,
+  "audit_class": "both",
+  "agree": true,
+  "note": "single-file: Read full manifest keys ['author', 'background', 'browser_action', 'browser_specific_settings', 'commands', 'content_scripts', 'default_locale', 'description', 'homepage_url', 'icons', 'incognito', 'manifest_version', 'name', 'optional_permissions', 'options_ui', 'permissions', 'sidebar_action', 'version', 'web_accessible_resources']; required permissions ['identity', 'menus', 'downloads', 'storage', 'tabs', '<all_urls>']; optional ['clipboardWrite', 'nativeMessaging', 'bookmarks', 'webRequest', 'webRequestBlocking', 'tabGroups']. UI hits ['sidebar_action'], permission hits ['identity', 'menus'], supported surface ['browser_action', 'content_scripts', 'options_ui'], explicit gecko_android=True. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": [
+   "identity",
+   "menus"
+  ]
+ },
+ {
+  "slug": "google-keep-notes",
+  "rank": 226,
+  "audit_class": "both",
+  "agree": true,
+  "note": "google-keep-notes: Read full manifest keys ['applications', 'background', 'browser_action', 'commands', 'content_scripts', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'sidebar_action', 'version']; required permissions ['contextualIdentities', 'cookies', 'tabs', 'webRequest', 'webRequestBlocking', 'contextMenus', 'downloads', 'storage', '<all_urls>']; optional None. UI hits ['sidebar_action'], permission hits ['contextualIdentities', 'menus'], supported surface ['browser_action', 'content_scripts', 'background_intercept'], explicit gecko_android=False. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "sidebar_action"
+  ],
+  "perm_hits": [
+   "contextualIdentities",
+   "menus"
+  ]
+ },
+ {
+  "slug": "adblock-plus",
+  "rank": 2,
+  "audit_class": "both",
+  "agree": true,
+  "note": "adblock-plus: Read full manifest keys ['author', 'background', 'browser_action', 'browser_specific_settings', 'content_scripts', 'default_locale', 'description', 'devtools_page', 'icons', 'manifest_version', 'name', 'optional_permissions', 'options_ui', 'permissions', 'short_name', 'version']; required permissions ['<all_urls>', 'alarms', 'contextMenus', 'notifications', 'storage', 'tabs', 'unlimitedStorage', 'webNavigation', 'webRequest', 'webRequestBlocking']; optional ['management']. UI hits ['devtools_page'], permission hits ['menus'], supported surface ['browser_action', 'content_scripts', 'options_ui', 'background_intercept'], explicit gecko_android=False. Class both agrees with frozen definition.",
+  "ui_hits": [
+   "devtools_page"
+  ],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "pastats-intelligent-history",
+  "rank": 7668,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "pastats-intelligent-history: Read full manifest keys ['browser_action', 'browser_specific_settings', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['history']; optional None. UI hits [], permission hits ['history'], supported surface ['browser_action'], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "history"
+  ]
+ },
+ {
+  "slug": "wxif",
+  "rank": 942,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "wxif: Read full manifest keys ['background', 'browser_specific_settings', 'default_locale', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['<all_urls>', 'contextMenus', 'activeTab']; optional None. UI hits [], permission hits ['menus'], supported surface [], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "clearcache",
+  "rank": 52,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "clearcache: Read full manifest keys ['author', 'background', 'browser_action', 'browser_specific_settings', 'commands', 'default_locale', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['browsingData', 'contextMenus', 'notifications', 'storage', 'tabs']; optional None. UI hits [], permission hits ['menus'], supported surface ['browser_action', 'options_ui'], explicit gecko_android=True. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "imagus",
+  "rank": 65,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "imagus: Read full manifest keys ['author', 'background', 'content_scripts', 'default_locale', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'update_url', 'version']; required permissions ['*://*/*', 'downloads', 'history', 'storage']; optional None. UI hits [], permission hits ['history'], supported surface ['content_scripts', 'options_ui'], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "history"
+  ]
+ },
+ {
+  "slug": "holdtab",
+  "rank": 3214,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "holdtab: Read full manifest keys ['applications', 'author', 'background', 'description', 'developer', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['storage', 'tabs', 'webRequest', 'history', 'webRequestBlocking', '<all_urls>']; optional None. UI hits [], permission hits ['history'], supported surface ['options_ui', 'background_intercept'], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "history"
+  ]
+ },
+ {
+  "slug": "ai-quiz-helper-groq-gemini",
+  "rank": 6453,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "ai-quiz-helper-groq-gemini: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'commands', 'content_scripts', 'description', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['storage', 'contextMenus', 'activeTab', 'tabs', '<all_urls>', 'https://api.groq.com/*', 'https://generativelanguage.googleapis.com/*']; optional None. UI hits [], permission hits ['menus'], supported surface ['browser_action', 'content_scripts', 'options_ui'], explicit gecko_android=True. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "kitsumi",
+  "rank": 3749,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "kitsumi: Read full manifest keys ['author', 'background', 'browser_action', 'browser_specific_settings', 'commands', 'content_scripts', 'content_security_policy', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'version', 'web_accessible_resources']; required permissions ['storage', 'tabs', 'activeTab', 'unlimitedStorage', 'contextMenus', '<all_urls>']; optional None. UI hits [], permission hits ['menus'], supported surface ['browser_action', 'content_scripts'], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "safetoopen-online-security",
+  "rank": 712,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "safetoopen-online-security: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_scripts', 'declarative_net_request', 'default_locale', 'description', 'homepage_url', 'host_permissions', 'icons', 'manifest_version', 'name', 'optional_permissions', 'permissions', 'short_name', 'version', 'web_accessible_resources']; required permissions ['downloads', 'storage', 'tabs', 'alarms', 'contextMenus', 'history', 'webRequest', 'webNavigation', 'scripting', 'nativeMessaging', 'declarativeNetRequestFeedback', 'declarativeNetRequestWithHostAccess', 'webRequestBlocking', 'declarativeNetRequest']; optional ['management', 'notifications']. UI hits [], permission hits ['history', 'menus'], supported surface ['action', 'content_scripts', 'declarative_net_request', 'background_intercept'], explicit gecko_android=True. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "history",
+   "menus"
+  ]
+ },
+ {
+  "slug": "base64-encoder-and-decoder",
+  "rank": 1895,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "base64-encoder-and-decoder: Read full manifest keys ['browser_action', 'browser_specific_settings', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['activeTab', 'storage', 'contextMenus']; optional None. UI hits [], permission hits ['menus'], supported surface ['browser_action'], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "language-reactor-sacrosanctx",
+  "rank": 287,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "language-reactor-sacrosanctx: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_scripts', 'content_security_policy', 'default_locale', 'description', 'host_permissions', 'icons', 'key', 'manifest_version', 'name', 'permissions', 'short_name', 'version', 'web_accessible_resources']; required permissions ['storage', 'contextMenus', 'activeTab', 'scripting']; optional None. UI hits [], permission hits ['menus'], supported surface ['action', 'content_scripts'], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "table2clipboard2",
+  "rank": 906,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "table2clipboard2: Read full manifest keys ['applications', 'background', 'commands', 'default_locale', 'description', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['<all_urls>', 'activeTab', 'menus', 'storage', 'clipboardWrite']; optional None. UI hits [], permission hits ['menus'], supported surface ['options_ui'], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "nosquint-plus",
+  "rank": 602,
+  "audit_class": "perm_only",
+  "agree": true,
+  "note": "nosquint-plus: Read full manifest keys ['applications', 'background', 'browser_action', 'content_scripts', 'default_locale', 'description', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['storage', 'tabs', 'webNavigation', '<all_urls>', 'management', 'contextMenus', 'cookies']; optional None. UI hits [], permission hits ['menus'], supported surface ['browser_action', 'content_scripts', 'options_ui'], explicit gecko_android=False. Class perm_only agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": [
+   "menus"
+  ]
+ },
+ {
+  "slug": "fullhex",
+  "rank": 9493,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "fullhex: Read full manifest keys ['browser_specific_settings', 'content_scripts', 'description', 'icons', 'manifest_version', 'name', 'version', 'web_accessible_resources']; required permissions None; optional None. UI hits [], permission hits [], supported surface ['content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "link-gopher",
+  "rank": 145,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "link-gopher: Read full manifest keys ['action', 'browser_specific_settings', 'content_security_policy', 'default_locale', 'description', 'homepage_url', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['scripting']; optional None. UI hits [], permission hits [], supported surface ['action'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "presentation-mode-for-reddit",
+  "rank": 617,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "presentation-mode-for-reddit: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'commands', 'content_scripts', 'description', 'homepage_url', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['activeTab', 'scripting', 'storage']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "twitch-badge-alerts",
+  "rank": 4764,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "twitch-badge-alerts: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'commands', 'default_locale', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'optional_host_permissions', 'optional_permissions', 'permissions', 'short_name', 'version']; required permissions ['storage', 'notifications', 'alarms', 'activeTab', 'scripting']; optional ['cookies']. UI hits [], permission hits [], supported surface ['action'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "redditpix",
+  "rank": 8766,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "redditpix: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'commands', 'content_scripts', 'description', 'homepage_url', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['activeTab', 'scripting', 'storage']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "hide-google-ai-overviews",
+  "rank": 72,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "hide-google-ai-overviews: Read full manifest keys ['browser_specific_settings', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['scripting', 'storage']; optional None. UI hits [], permission hits [], supported surface ['content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "enteblock",
+  "rank": 9932,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "enteblock: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'content_scripts', 'description', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['storage', 'tabs', 'webRequest', 'webRequestBlocking', '<all_urls>', 'alarms']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts', 'options_ui', 'background_intercept'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "rutuberovnet",
+  "rank": 4546,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "rutuberovnet: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'content_scripts', 'description', 'icons', 'manifest_version', 'name', 'optional_permissions', 'permissions', 'short_name', 'version']; required permissions ['proxy', 'storage', 'tabs', 'webNavigation', 'management', '<all_urls>']; optional ['privacy']. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "youtube-recommended-videos",
+  "rank": 24,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "youtube-recommended-videos: Read full manifest keys ['action', 'author', 'background', 'browser_specific_settings', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'short_name', 'version', 'web_accessible_resources']; required permissions ['storage', 'webRequest']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts', 'background_intercept'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "3movs-video-downloader",
+  "rank": 8557,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "3movs-video-downloader: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions []; optional None. UI hits [], permission hits [], supported surface ['action'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "steam-lens-my-gaming-companion",
+  "rank": 9856,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "steam-lens-my-gaming-companion: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'content_scripts', 'description', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['storage', 'alarms', 'notifications', '*://*.steampowered.com/*', '*://*.steamcommunity.com/*', '*://steamdb.info/*', '*://api.steampowered.com/*', '*://www.cheapshark.com/*', '*://mwttblazgyoxwpavuitl.supabase.co/*']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts', 'options_ui'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "leadharvest-ai",
+  "rank": 8845,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "leadharvest-ai: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'options_page', 'permissions', 'version']; required permissions ['storage', 'scripting', 'tabs', 'activeTab', 'downloads', 'alarms']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts', 'options_page'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "smart-autofill-form",
+  "rank": 9398,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "smart-autofill-form: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'commands', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'optional_host_permissions', 'options_ui', 'permissions', 'version', 'web_accessible_resources']; required permissions ['activeTab', 'tabs', 'storage', 'unlimitedStorage', 'scripting', 'webNavigation', 'alarms', 'downloads', 'nativeMessaging']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts', 'options_ui'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "scraping-css-xpath-finder",
+  "rank": 8275,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "scraping-css-xpath-finder: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'commands', 'default_locale', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'short_name', 'version']; required permissions ['activeTab', 'scripting', 'storage']; optional None. UI hits [], permission hits [], supported surface ['action'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "dotgit",
+  "rank": 615,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "dotgit: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['webRequest', 'storage', 'notifications', 'downloads', 'tabs', 'scripting']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts', 'options_ui', 'background_intercept'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "no-login",
+  "rank": 427,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "no-login: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_scripts', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['storage', 'activeTab', 'scripting']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "old-reddit-redirect",
+  "rank": 69,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "old-reddit-redirect: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_scripts', 'declarative_net_request', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['storage', 'cookies', 'declarativeNetRequestWithHostAccess']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts', 'declarative_net_request'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "reddit-18-popup-remover",
+  "rank": 1408,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "reddit-18-popup-remover: Read full manifest keys ['browser_specific_settings', 'content_scripts', 'description', 'manifest_version', 'name', 'permissions', 'version']; required permissions []; optional None. UI hits [], permission hits [], supported surface ['content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "tap-to-fullscreen",
+  "rank": 8697,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "tap-to-fullscreen: Read full manifest keys ['browser_action', 'browser_specific_settings', 'content_scripts', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['storage']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "cashdeals-ai-coupons-cashback",
+  "rank": 8428,
+  "audit_class": "clean_explicit",
+  "agree": true,
+  "note": "cashdeals-ai-coupons-cashback: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'content_scripts', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'version', 'web_accessible_resources']; required permissions ['storage', 'activeTab', 'alarms', 'https://api.cashdeals.ai/*', 'https://sa.cashdeals.ai/*']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts'], explicit gecko_android=True. Class clean_explicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "disable-autoplay",
+  "rank": 254,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "disable-autoplay: Read full manifest keys ['applications', 'background', 'browser_action', 'content_scripts', 'description', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version', 'web_accessible_resources']; required permissions ['tabs', 'storage']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts', 'options_ui'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "skip-translate-pages",
+  "rank": 9006,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "skip-translate-pages: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['webRequest', 'webRequestBlocking']; optional None. UI hits [], permission hits [], supported surface ['action', 'background_intercept'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "go-to-random-tab",
+  "rank": 1185,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "go-to-random-tab: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'commands', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['tabs']; optional None. UI hits [], permission hits [], supported surface ['browser_action'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "video-editor-by-mr-bear",
+  "rank": 8653,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "video-editor-by-mr-bear: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'content_security_policy', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version', 'web_accessible_resources']; required permissions ['<all_urls>', 'activeTab', 'tabs', 'storage']; optional None. UI hits [], permission hits [], supported surface ['browser_action'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "lina_dicto_english_for_webexte",
+  "rank": 6685,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "lina_dicto_english_for_webexte: Read full manifest keys ['author', 'background', 'browser_action', 'browser_specific_settings', 'content_scripts', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['activeTab']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "yt-premium",
+  "rank": 556,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "yt-premium: Read full manifest keys ['author', 'browser_specific_settings', 'content_scripts', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'version']; required permissions None; optional None. UI hits [], permission hits [], supported surface ['content_scripts'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "audio-editor-by-mr-bear",
+  "rank": 9272,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "audio-editor-by-mr-bear: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'content_security_policy', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version', 'web_accessible_resources']; required permissions ['<all_urls>', 'activeTab', 'tabs', 'storage']; optional None. UI hits [], permission hits [], supported surface ['browser_action'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "auto-memory-saver",
+  "rank": 4629,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "auto-memory-saver: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'description', 'host_permissions', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['tabs', 'storage', 'scripting', 'browsingData']; optional None. UI hits [], permission hits [], supported surface ['action'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "new-tab-for-android",
+  "rank": 7011,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "new-tab-for-android: Read full manifest keys ['applications', 'background', 'description', 'manifest_version', 'name', 'options_ui', 'page_action', 'permissions', 'version']; required permissions ['activeTab', 'tabs', '<all_urls>', 'notifications', 'storage']; optional None. UI hits [], permission hits [], supported surface ['page_action', 'options_ui'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "aliexpress-media-downloader-pr",
+  "rank": 6260,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "aliexpress-media-downloader-pr: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'content_scripts', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'options_ui', 'permissions', 'version']; required permissions ['downloads', 'activeTab', 'tabs', 'storage', '*://*.aliexpress.com/*']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts', 'options_ui'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "desktop-wikipedia",
+  "rank": 3886,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "desktop-wikipedia: Read full manifest keys ['author', 'background', 'browser_specific_settings', 'description', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['*://*.wikipedia.org/*', 'webRequest', 'webRequestBlocking']; optional None. UI hits [], permission hits [], supported surface ['background_intercept'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "netzilo-secure-browser",
+  "rank": 7505,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "netzilo-secure-browser: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'content_scripts', 'content_security_policy', 'default_locale', 'description', 'host_permissions', 'icons', 'manifest_version', 'name', 'permissions', 'storage', 'version', 'web_accessible_resources']; required permissions ['tabs', 'downloads', 'notifications', 'declarativeNetRequest', 'webRequest', 'webRequestBlocking', 'webRequestAuthProvider', 'webNavigation', 'cookies', 'storage', 'proxy', 'alarms', 'scripting']; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts', 'background_intercept'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "gfd-down-button",
+  "rank": 5657,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "gfd-down-button: Read full manifest keys ['action', 'author', 'browser_specific_settings', 'content_scripts', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'version']; required permissions None; optional None. UI hits [], permission hits [], supported surface ['action', 'content_scripts'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "ignore-x-frame-options-header",
+  "rank": 203,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "ignore-x-frame-options-header: Read full manifest keys ['background', 'browser_action', 'description', 'homepage_url', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['<all_urls>', 'webRequest', 'webRequestBlocking', 'storage', 'webNavigation']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'background_intercept'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "youtube-unblock-nikolaevevge",
+  "rank": 883,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "youtube-unblock-nikolaevevge: Read full manifest keys ['applications', 'background', 'browser_action', 'content_security_policy', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version', 'web_accessible_resources']; required permissions ['proxy', 'webRequest', 'webRequestBlocking', 'storage', 'https://blog.ivru.net/', '*://*.googlevideo.com/*', '*://googlevideo.com/*', '*://*.youtu.be/*', '*://youtu.be/*', '*://google.ru/*', '*://*.google.ru/*', '*://google.com/*', '*://*.google.com/*', '*://*.instagram.com/*', '*://instagram.com/*', '*://*.fbcdn.net/*', '*://fbcdn.net/*', '*://*.facebook.com/*', '*://facebook.com/*', '*://*.fb.com/*', '*://fb.com/*', '*://*.chatgpt.com/*', '*://chatgpt.com/*', '*://*.youtube.com/*', '*://youtube.com/*', '*://*.ionos.com/*', '*://ionos.com/*', '*://*.ytimg.com/*', '*://ytimg.com/*', '*://*.ggpht.com/*', '*://ggpht.com/*', '*://*.cdninstagram.com/*', '*://cdninstagram.com/*']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'background_intercept'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "buff-me-up-baby",
+  "rank": 6622,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "buff-me-up-baby: Read full manifest keys ['background', 'browser_specific_settings', 'content_scripts', 'description', 'icons', 'manifest_version', 'name', 'page_action', 'permissions', 'short_name', 'version', 'web_accessible_resources']; required permissions ['declarativeContent']; optional None. UI hits [], permission hits [], supported surface ['page_action', 'content_scripts'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "kalkulator-by-remonafide",
+  "rank": 6335,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "kalkulator-by-remonafide: Read full manifest keys ['browser_specific_settings', 'content_scripts', 'description', 'manifest_version', 'name', 'permissions', 'version', 'web_accessible_resources']; required permissions ['storage']; optional None. UI hits [], permission hits [], supported surface ['content_scripts'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "all-downloader-professional",
+  "rank": 293,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "all-downloader-professional: Read full manifest keys ['background', 'browser_action', 'browser_specific_settings', 'content_scripts', 'default_locale', 'description', 'icons', 'incognito', 'manifest_version', 'name', 'options_ui', 'permissions', 'short_name', 'version', 'web_accessible_resources']; required permissions ['downloads', 'notifications', '*://*/*', 'webRequest', 'webRequestBlocking', 'tabs', 'storage', 'management', 'http://*/*', 'https://*/*']; optional None. UI hits [], permission hits [], supported surface ['browser_action', 'content_scripts', 'options_ui', 'background_intercept'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "neko-login",
+  "rank": 5996,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "neko-login: Read full manifest keys ['action', 'background', 'browser_specific_settings', 'description', 'host_permissions', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['cookies', 'storage', 'tabs', 'scripting']; optional None. UI hits [], permission hits [], supported surface ['action'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ },
+ {
+  "slug": "sensitive-flag-tool-for-x",
+  "rank": 5134,
+  "audit_class": "clean_implicit",
+  "agree": true,
+  "note": "sensitive-flag-tool-for-x: Read full manifest keys ['browser_specific_settings', 'content_scripts', 'default_locale', 'description', 'icons', 'manifest_version', 'name', 'permissions', 'version']; required permissions ['storage']; optional None. UI hits [], permission hits [], supported surface ['content_scripts'], explicit gecko_android=False. Class clean_implicit agrees with frozen definition.",
+  "ui_hits": [],
+  "perm_hits": []
+ }
+]
